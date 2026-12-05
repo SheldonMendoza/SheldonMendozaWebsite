@@ -1211,6 +1211,9 @@ body.lightbox-open {
 }
 
 .insight-card:hover { background: var(--navy-900); }
+/* A lone last card spans the row instead of leaving an empty grid cell */
+.insight-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+
 
 .insight-category,
 .article-category,
